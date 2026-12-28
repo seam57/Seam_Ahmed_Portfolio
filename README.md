@@ -31,7 +31,7 @@ A responsive personal portfolio for Md Seam Ahmed, Software Engineering student 
 ## Tech stack
 
 - HTML5, CSS3 (custom properties, grid, `light-dark()`), vanilla JavaScript
-- Google Fonts: Inter, Inter Tight, JetBrains Mono
+- Google Fonts: Inter, Inter Tight
 - Hosting: Vercel
 
 ## Project structure
